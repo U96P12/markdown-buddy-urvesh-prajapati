@@ -1,42 +1,84 @@
 ---
-title: "Retail Sales Analysis — Script Documentation"
+title: "Retail Sales Analysis Using R"
 author: "Urvesh Prajapati"
 output: html_document
 ---
 
-**AI Assistance Declaration (draft; confirm before submission):** I used ChatGPT (GPT-6.2, December 14, 2026) for project ideation, documentation layout and writing assistance. Actual prompt: “analyze it and prepare a ready to submit document”. See [AI_Appendix.md](AI_Appendix.md) for the prompt record. Student verification, final edits and any calculations remain to be completed by me. I am responsible for the accuracy and originality of the final work.
+**AI Assistance Declaration:** I used ChatGPT (GPT-6.2,
+December 2026) for project planning, documentation,
+code guidance, debugging and writing assistance.
+I executed the R code in Google Colab and cross-checked
+the numerical results using Google Sheets.
 
-# Purpose
+# 1. Project Purpose
 
-The planned `sales_analysis.R` script will summarize synthetic retail sales by category. This document describes its intended behavior; it does not certify an implemented script.
+This project analyzes synthetic retail sales data using R
+to calculate product revenue, total revenue and average
+revenue and visualize product performance.
 
-## Inputs
+# 2. Input Data
 
 | Field | Type | Description |
-| --- | --- | --- |
-| `category` | Character | Fictional product category |
-| `sales` | Numeric | Fictional sales amount in CAD |
+|---|---|---|
+| product | Character | Product name |
+| quantity | Numeric | Number of units sold |
+| price | Numeric | Unit price in CAD |
+| revenue | Numeric | Calculated product revenue |
 
-## Processing steps
+# 3. Dataset Creation
 
-1. Import synthetic records.
-2. Inspect column names and data types.
-3. Check missing or invalid sales values.
-4. Summarize sales by category.
-5. Compare the result with a spreadsheet calculation.
-
-## Example code chunk
-
-Insert your own tested R statements in the chunk below. Evaluation is disabled until the script has been authored and verified.
-
-```{r example, eval=FALSE}
-# Student: insert your personally authored R example here.
+```{r dataset}
+product <- c("Laptop", "Mouse", "Keyboard", "Monitor", "Headphones")
+quantity <- c(5, 20, 15, 8, 12)
+price <- c(800, 25, 45, 200, 60)
+sales <- data.frame(product, quantity, price)
+print(sales)
 ```
 
-## Outputs
+# 4. Revenue Calculation
 
-The intended output is a table with one row per category and its total sales in CAD. No actual output is reported yet.
+Revenue is calculated by multiplying the quantity sold
+by the unit price.
 
-## Validation
+```{r revenue}
+sales$revenue <- sales$quantity * sales$price
+print(sales)
+sum(sales$revenue)
+mean(sales$revenue)
+```
 
-Knit this document in RStudio or Posit Cloud. Check the rendered headings, table and code chunk. Record the actual result and any edits in the appendix.
+# 5. Data Visualization
+
+```{r visualization}
+barplot(
+  height = sales$revenue,
+  names.arg = sales$product,
+  main = "Revenue by Product",
+  xlab = "Product",
+  ylab = "Revenue ($)",
+  col = "steelblue"
+)
+```
+
+# 6. Results
+
+- Total revenue: $7,495
+- Average revenue per product: $1,499
+- Highest revenue: Laptop ($4,000)
+- Lowest revenue: Mouse ($500)
+
+# 7. Independent Verification
+
+The revenue calculations were cross-checked using
+Google Sheets. All five product revenue values,
+total revenue and average revenue matched the R output.
+
+# 8. Conclusion
+
+The analysis demonstrates how R can be used to process
+retail sales data, calculate revenue and visualize product
+performance. Laptops generated the highest revenue,
+while mice generated the lowest revenue.
+
+Markdown documentation improves the readability,
+reproducibility and understanding of analytical projects.
