@@ -1,17 +1,28 @@
-**AI Assistance Declaration (draft; confirm before submission):** I used ChatGPT (GPT-6.2, December 14, 2026) for project ideation, documentation layout and writing assistance. Actual prompt: “analyze it and prepare a ready to submit document”. See [AI_Appendix.md](AI_Appendix.md) for the prompt record. Student verification, final edits and any calculations remain to be completed by me. I am responsible for the accuracy and originality of the final work.
+# Reflection – Markdown Buddy Assignment
 
-# Reflection
+**Student:** Urvesh Prajapati  
+**Course:** BDA400 – Assignment 1
 
-The supplied assignment mentions three reflection questions but does not provide their exact wording. The following are suggested reflection topics, not a substitute for the instructor's questions. Revise these notes in your own words after completing the workflow.
+## Learning Experience
 
-## 1. How can AI support documentation?
+Through this assignment, I learned how Markdown and R Markdown can be used to document a data analytics project in a structured and professional manner. I also gained practical experience using GitHub to manage project files.
 
-AI can suggest a consistent structure and help make technical explanations easier to read. For this project, the proposed overview, installation, inputs and usage sections provide a useful starting point.
+I created a synthetic retail sales dataset using R, calculated individual product revenue, total revenue and average revenue, and generated a bar chart to compare product performance.
 
-## 2. What limitations require human review?
+## Role of Artificial Intelligence
 
-AI may describe dependencies or outputs that do not match the actual script. A student must check the documentation against the implemented project and preview the Markdown and R Markdown files rather than assuming the formatting works.
+ChatGPT helped me understand Markdown formatting, organize project documentation, troubleshoot coding issues and understand the steps required to render an R Markdown document.
 
-## 3. How can AI be used responsibly?
+Although AI assistance made the process easier, I learned that its suggestions must be reviewed and verified before implementation.
 
-Disclose the tool and prompts, use synthetic data, and retain responsibility for final edits and verification. After completing the project, add specific examples of changes you made and what you learned from the previews.
+## Verification and Challenges
+
+One challenge was configuring the R environment and rendering the R Markdown file. I also identified and corrected a missing dataset creation section in the HTML report.
+
+I verified my R calculations using Google Sheets. Both tools produced a total revenue of $7,495 and an average revenue of $1,499.
+
+## Conclusion
+
+This assignment improved my understanding of R programming, technical documentation, GitHub and responsible AI usage. I learned that clear documentation and independent verification are essential for producing reliable and reproducible analytical results.
+
+In future projects, I would use AI as a supporting tool while maintaining responsibility for the accuracy and quality of my work.
