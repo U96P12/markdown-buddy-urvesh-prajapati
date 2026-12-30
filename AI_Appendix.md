@@ -1,52 +1,43 @@
-**AI Assistance Declaration (draft; confirm before submission):** I used ChatGPT (GPT-6.2, December 14, 2026) for project ideation, documentation layout and writing assistance. Actual prompt: “analyze it and prepare a ready to submit document”. See [AI_Appendix.md](AI_Appendix.md) for the prompt record. Student verification, final edits and any calculations remain to be completed by me. I am responsible for the accuracy and originality of the final work.
+## Additional AI Assistance Record
 
-# AI Assistance Appendix
+**Tool:** ChatGPT (GPT-6.2)  
+**Date:** December 30, 2026
 
-## Actual interaction
+| Prompt or input | Key AI response |
+|---|---|
+| "Guide me to finish remaining work step by step" | Provided implementation and documentation guidance. |
+| "What to do after clicking on new code" | Explained dataset creation using R vectors and data frames. |
+| R code screenshots | Identified coding errors and suggested corrections. |
+| Revenue calculation screenshots | Reviewed the executed R results. |
+| Google Sheets screenshots | Reviewed the consistency of spreadsheet and R results. |
+| R Markdown screenshots | Identified outdated documentation and missing code sections. |
+| HTML report screenshots | Identified the missing dataset creation section and recommended correction. |
+| GitHub screenshots | Guided repository updates and README formatting. |
+| Reflection assistance | Provided an AI-assisted reflection draft for personal review. |
 
-- Tool: ChatGPT, GPT-6.2.
-- Date: December 14, 2026.
-- Actual prompt: “analyze it and prepare a ready to submit document” (assignment PDF attached).
-- Key response: proposed a synthetic retail sales project and drafted README, R Markdown documentation, reflection scaffolding and verification instructions. No R analysis or numerical results were generated.
+## Verification Results
 
-## Step 1 — Proposed README outline
+| Metric | R Output | Google Sheets |
+|---|---:|---:|
+| Laptop | 4000 | 4000 |
+| Mouse | 500 | 500 |
+| Keyboard | 675 | 675 |
+| Monitor | 1600 | 1600 |
+| Headphones | 720 | 720 |
+| Total Revenue | 7495 | 7495 |
+| Average Revenue | 1499 | 1499 |
 
-- Overview
-- Project structure
-- Installation
-- Inputs and outputs
-- Example Code
-- Example Usage
-- License
-- AI Assistance Disclosure
+All seven displayed numerical results matched.
 
-## Suggested follow-up prompts (not yet executed)
+## Refinements and Corrections
 
-| Stage | Prompt |
-| --- | --- |
-| 1 seed | Explain what sections a good GitHub README for an R data analysis project should include. |
-| 1 refinement | Revise the sections list so it’s concise and uses Markdown headers and bullet formatting. |
-| 1 critique | Check the Markdown syntax for correctness and readability. |
-| 2 seed | Here’s a summary of my R project: synthetic retail sales analysis by category using base R. Generate a professional README.md file using Markdown. |
-| 2 refinement | Add sections for Installation, Example Code, and License. Keep tone concise and professional. |
-| 2 critique | Review the Markdown for syntax errors and suggest 2 improvements for clarity. |
-| 3 seed | Here’s my R script description: import synthetic sales, validate fields and summarize by category. Suggest Markdown formatting and code block examples. |
-| 3 refinement | Add syntax highlighting and improve section organization (e.g., # Purpose, ## Inputs, ## Outputs). |
-| 3 critique | Is the Markdown consistent with RMarkdown best practices? |
+- Corrected the R data frame creation statement.
+- Updated the R Markdown input fields.
+- Replaced draft documentation with actual analytical results.
+- Corrected the missing dataset creation section.
+- Rendered the R Markdown document using Google Colab.
+- Updated the GitHub repository and README documentation.
 
-Run these in separate interactions and record actual key responses and dates. Do not describe suggested prompts as completed interactions.
+## Responsible AI Usage
 
-## Student verification record
-
-| Check | Status / evidence to add |
-| --- | --- |
-| Read [GitHub Markdown guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) | Pending |
-| Compare outline with [tidyverse README](https://github.com/tidyverse/tidyverse) | Pending: record three common sections and differences |
-| Write and test own R script | Pending |
-| Primary calculation in Sheets, independent R cross-check and self/peer spot-check | Pending: record actual results |
-| GitHub README preview | Pending: record headings, lists, tables and code rendering |
-| RStudio / Posit Cloud knit | Pending: record output and fixes |
-| Student edits and refinement | Pending: describe actual changes |
-| Repository upload and LMS submission | Pending |
-
-Source: CDI College BDA400 Assignment 1 instructions, pages 1–5.
+AI assistance included documentation drafting, code examples, debugging, verification guidance and writing assistance. The R code was executed in Google Colab, and the numerical results were cross-checked using Google Sheets. The project used synthetic retail sales data.
