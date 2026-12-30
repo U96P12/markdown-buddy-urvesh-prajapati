@@ -4,9 +4,13 @@
 **Course:** BDA400  
 **Assignment 1:** Markdown Buddy
 
-## AI Assistance Declaration
+## AI Assistance Disclosure
 
-I used ChatGPT (GPT-6.2, December 2026) for project planning, Markdown documentation, R code guidance, debugging and writing assistance. I executed the R code in Google Colab and cross-checked the numerical results using Google Sheets. AI assistance is documented in AI_Appendix.md.
+ChatGPT (GPT-6.2, December 2026) was used for project planning, Markdown formatting, documentation drafting, R code guidance and debugging.
+
+The main prompts and key AI responses are documented in AI_Appendix.md.
+
+The documentation was revised after reviewing the AI outputs. The R code was executed in Google Colab, numerical results were cross-checked using Google Sheets, and Markdown formatting was reviewed using GitHub Preview.
 
 ## Project Overview
 
