@@ -1,0 +1,42 @@
+---
+title: "Retail Sales Analysis — Script Documentation"
+author: "Urvesh Prajapati"
+output: html_document
+---
+
+**AI Assistance Declaration (draft; confirm before submission):** I used ChatGPT (GPT-6.2, December 14, 2026) for project ideation, documentation layout and writing assistance. Actual prompt: “analyze it and prepare a ready to submit document”. See [AI_Appendix.md](AI_Appendix.md) for the prompt record. Student verification, final edits and any calculations remain to be completed by me. I am responsible for the accuracy and originality of the final work.
+
+# Purpose
+
+The planned `sales_analysis.R` script will summarize synthetic retail sales by category. This document describes its intended behavior; it does not certify an implemented script.
+
+## Inputs
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `category` | Character | Fictional product category |
+| `sales` | Numeric | Fictional sales amount in CAD |
+
+## Processing steps
+
+1. Import synthetic records.
+2. Inspect column names and data types.
+3. Check missing or invalid sales values.
+4. Summarize sales by category.
+5. Compare the result with a spreadsheet calculation.
+
+## Example code chunk
+
+Insert your own tested R statements in the chunk below. Evaluation is disabled until the script has been authored and verified.
+
+```{r example, eval=FALSE}
+# Student: insert your personally authored R example here.
+```
+
+## Outputs
+
+The intended output is a table with one row per category and its total sales in CAD. No actual output is reported yet.
+
+## Validation
+
+Knit this document in RStudio or Posit Cloud. Check the rendered headings, table and code chunk. Record the actual result and any edits in the appendix.
